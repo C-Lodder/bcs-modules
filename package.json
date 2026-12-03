@@ -14,6 +14,6 @@
   "devDependencies": {
     "cssnano": "^9.8.0",
     "postcss": "^8.5.10",
-    "terser": "^5.14.2"
+    "terser": "^5.51.3"
   }
 }
